@@ -1,0 +1,22 @@
+[project]
+name = "agent-action-monitor"
+version = "0.1.0"
+description = "Deterministic action-required detection and notifications for terminal AI coding agents."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [
+  { name = "Yorrick Jansen" }
+]
+keywords = [
+  "ai-agents",
+  "claude-code",
+  "codex",
+  "monitoring",
+  "notifications",
+  "tmux"
+]
+
+[project.urls]
+Homepage = "https://github.com/yorrick/agent-action-monitor"
+Issues = "https://github.com/yorrick/agent-action-monitor/issues"

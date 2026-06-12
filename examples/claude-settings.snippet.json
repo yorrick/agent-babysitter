@@ -1,0 +1,71 @@
+{
+  "hooks": {
+    "Notification": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "CLAUDE_ACTION_MONITOR_DIR=$HOME/.claude/action-monitor CLAUDE_ACTION_MONITOR_LABEL=global uv --quiet run --script $HOME/.claude/hooks/claude_action_monitor.py hook",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "AskUserQuestion|ExitPlanMode",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "CLAUDE_ACTION_MONITOR_DIR=$HOME/.claude/action-monitor CLAUDE_ACTION_MONITOR_LABEL=global uv --quiet run --script $HOME/.claude/hooks/claude_action_monitor.py hook",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "CLAUDE_ACTION_MONITOR_DIR=$HOME/.claude/action-monitor CLAUDE_ACTION_MONITOR_LABEL=global uv --quiet run --script $HOME/.claude/hooks/claude_action_monitor.py hook",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "StopFailure": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "CLAUDE_ACTION_MONITOR_DIR=$HOME/.claude/action-monitor CLAUDE_ACTION_MONITOR_LABEL=global uv --quiet run --script $HOME/.claude/hooks/claude_action_monitor.py hook",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "CLAUDE_ACTION_MONITOR_DIR=$HOME/.claude/action-monitor CLAUDE_ACTION_MONITOR_LABEL=global uv --quiet run --script $HOME/.claude/hooks/claude_action_monitor.py hook",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Elicitation": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "CLAUDE_ACTION_MONITOR_DIR=$HOME/.claude/action-monitor CLAUDE_ACTION_MONITOR_LABEL=global uv --quiet run --script $HOME/.claude/hooks/claude_action_monitor.py hook",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
