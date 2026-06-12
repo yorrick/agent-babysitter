@@ -1,5 +1,5 @@
 [project]
-name = "agent-action-monitor"
+name = "agent-babysitter"
 version = "0.1.0"
 description = "Deterministic action-required detection and notifications for terminal AI coding agents."
 readme = "README.md"
@@ -18,5 +18,5 @@ keywords = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yorrick/agent-action-monitor"
-Issues = "https://github.com/yorrick/agent-action-monitor/issues"
+Homepage = "https://github.com/yorrick/agent-babysitter"
+Issues = "https://github.com/yorrick/agent-babysitter/issues"

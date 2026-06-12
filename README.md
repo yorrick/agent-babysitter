@@ -1,12 +1,12 @@
-# Agent Action Monitor
+# Agent Babysitter
 
 Deterministic action-required detection for terminal AI coding agents.
 
-Agent Action Monitor turns agent lifecycle signals into a small local event
-stream, then runs notification actions when a session genuinely needs human
-attention. The first adapter targets Claude Code hooks. The project is structured
-so additional adapters, such as Codex session monitoring, can emit the same event
-shape later.
+Agent Babysitter watches terminal AI coding agents while they work. It turns
+agent lifecycle signals into a small local event stream, then runs notification
+actions when a session genuinely needs human attention. The first adapter
+targets Claude Code hooks. The project is structured so additional adapters,
+such as Codex session monitoring, can emit the same event shape later.
 
 This is a monitor and notification layer. It does not send prompts, choose
 answers, approve permissions, or drive workflow commands.
@@ -38,7 +38,7 @@ Supported today:
 
 Planned shape:
 
-- additional adapters that emit the same `agent-action-monitor/v1` event model
+- additional adapters that emit the same `agent-babysitter/v1` event model
 - optional notification actions for other platforms
 
 Out of scope:
